@@ -1,0 +1,12 @@
+// https://www.codewars.com/kata/5601409514fc93442500010b
+#include <vector>
+
+bool betterThanAverage(std::vector<int> classPoints, int yourPoints) {
+    long long sum = 0;
+    for (int points : classPoints) {
+        sum += points;
+    }
+    long long count = static_cast<long long>(classPoints.size()) + 1;
+    long long totalSum = sum + yourPoints;
+    return static_cast<long long>(yourPoints) * count > totalSum;
+}
