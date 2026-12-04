@@ -1,0 +1,6 @@
+// https://www.codewars.com/kata/582cb0224e56e068d800003c
+int litres(double time) {
+    double wynik = time * 0.5;
+    int pelne_litry = floor (wynik);
+    return pelne_litry;
+}
